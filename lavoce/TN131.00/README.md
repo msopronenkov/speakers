@@ -1,18 +1,18 @@
-# Lavoce TN131.01 — 1" silk dome tweeter: measured dimensions, 3D model (STL, GLB), mounting drawing
+# Lavoce TN131.00 — 1" silk dome tweeter: measured dimensions, 3D model (STL, GLB), mounting drawing
 
-3D model and dimensional drawing of the **Lavoce TN131.01** tweeter (Lavoce TN131 series, 25 mm / 1" dome),
+3D model and dimensional drawing of the **Lavoce TN131.00** tweeter (Lavoce TN131 series, 25 mm / 1" dome),
 measured from a real unit with calipers. Use it for speaker cabinet design, baffle cut-outs, CAD fit checks
 and DIY loudspeaker projects.
 
-![Lavoce TN131.01 dimensions](lavoce-tn131.01-dimensions.png)
+![Lavoce TN131.00 dimensions](lavoce-tn131.00-dimensions.png)
 
 ## Files
 
 | File | What |
 |---|---|
-| [`lavoce-tn131.01.stl`](lavoce-tn131.01.stl) | 3D model, STL, mm |
-| [`lavoce-tn131.01.glb`](lavoce-tn131.01.glb) | 3D model, glTF binary (coloured parts), mm |
-| [`lavoce-tn131.01-dimensions.png`](lavoce-tn131.01-dimensions.png) | Drawing with dimensions: front, rear, side section |
+| [`lavoce-tn131.00.stl`](lavoce-tn131.00.stl) | 3D model, STL, mm |
+| [`lavoce-tn131.00.glb`](lavoce-tn131.00.glb) | 3D model, glTF binary (coloured parts), mm |
+| [`lavoce-tn131.00-dimensions.png`](lavoce-tn131.00-dimensions.png) | Drawing with dimensions: front, rear, side section |
 
 Model origin: centre of the flange front face; +Z is towards the dome (front), the body goes to −Z.
 
@@ -32,7 +32,7 @@ Model origin: centre of the flange front face; +Z is towards the dome (front), t
 
 ## Кратко по-русски
 
-**Lavoce TN131.01** — высокочастотный динамик (твитер) с куполом 25 мм (1"). Здесь — его 3D-модель
+**Lavoce TN131.00** — высокочастотный динамик (твитер) с куполом 25 мм (1"). Здесь — его 3D-модель
 (STL, GLB) и чертёж с размерами, снятыми штангенциркулем с реального экземпляра: для проектирования
 корпуса акустики, выреза в передней панели и проверки посадки в CAD.
 
@@ -46,6 +46,6 @@ Dimensions are measured from one sample, not taken from the manufacturer's datas
 unit before cutting. Electrical and acoustic parameters (Fs, sensitivity, impedance) are in the official
 Lavoce datasheet.
 
-Keywords: Lavoce TN131.01, Lavoce TN131, tweeter, dome tweeter, 1 inch tweeter, 25 mm tweeter, 3D model,
+Keywords: Lavoce TN131.00, Lavoce TN131, tweeter, dome tweeter, 1 inch tweeter, 25 mm tweeter, 3D model,
 STL, CAD, dimensions, drawing, cut-out, mounting, DIY speaker, loudspeaker, твитер, высокочастотный динамик,
 ВЧ-динамик, купольный твитер, размеры, чертёж, 3D-модель.
